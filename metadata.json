@@ -1,0 +1,6 @@
+{
+  "name": "Ashwood Records",
+  "description": "An independent record label focused on raw emotion, heavy sound, and authentic storytelling, featuring artist rosters, curated audio snippets, and an interactive demo submission portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
